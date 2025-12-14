@@ -1,0 +1,86 @@
+<body class="is-preload">
+    <div id="wrapper">
+
+        <!-- Header -->
+        <header id="header">
+            <a href="index.html" class="logo">Portfolio</a>
+        </header>
+
+        <!-- Main -->
+        <div id="main">
+            <section class="post">
+                <header class="major">
+                    <h1>Grantmaker Segmentation for PACE (Nonprofit)</h1>
+                    <p>Identifying mission-aligned grantmakers for a local nonprofit using IRS exempt organization data.
+                    </p>
+                </header>
+
+                <h2>Project overview</h2>
+                <p>
+                    This project uses the IRS Exempt Organizations Business Master File (BMF) to surface
+                    high-potential grantmakers in Greater New Bedford for People Acting in Community Endeavors (PACE),
+                    a local human services nonprofit. The goal was to move from ad hoc searching to a repeatable,
+                    data-driven shortlist of funders whose missions and capacity align with PACE's programs.
+                </p>
+
+                <h2>Deliverables</h2>
+                <ul>
+                    <li>Filtered dataset of IRS exempt organizations serving Greater New Bedford</li>
+                    <li>Segmentation logic for mission alignment, financial capacity and filing status</li>
+                    <li>Variable dictionary describing each field used from the IRS BMF file</li>
+                    <li>Code tables for asset, income and filing requirement codes</li>
+                    <li>Documentation of a repeatable workflow to refresh the analysis annually</li>
+                </ul>
+
+                <h2>Role and tools</h2>
+                <ul>
+                    <li>Role: Data analyst for PACE New Bedford</li>
+                    <li>Tools: Python, R, IRS Exempt Organizations BMF data, GitHub</li>
+                </ul>
+
+                <h2>Methodology</h2>
+                <ul>
+                    <li>Imported the IRS Exempt Organizations BMF file (de>eu_ma.csv</code>) for Massachusetts.</li>
+                    <li>Filtered records to Greater New Bedford by city and ZIP code and removed entities without public
+                        filings.</li>
+                    <li>Standardized key categorical fields such as NTEE codes, asset and income codes, and filing
+                        requirement codes.</li>
+                    <li>Segmented organizations by mission alignment with PACE, financial capacity and filing
+                        characteristics (990 vs 990-PF, public charity vs private foundation).</li>
+                    <li>Documented each field and code in a variable dictionary and separate code tables.</li>
+                </ul>
+
+                <h2>Code and repository</h2>
+                <p>
+                    The full workflow, including data cleaning steps, segmentation logic and documentation files,
+                    is available in the GitHub repository:
+                    <a href="https://github.com/lisaoliv/nonprofit" target="_blank">lisaoliv/nonprofit</a>.
+                </p>
+
+                <h2>Outcomes</h2>
+                <p>
+                    The analysis produced a ranked shortlist of mission-aligned, financially capable grantmakers
+                    in Greater New Bedford and a documented process that PACE staff can reuse to update the list.
+                    The project demonstrates applied nonprofit analytics, data documentation and repeatable use of
+                    public IRS data for grant strategy.
+                </p>
+            </section>
+        </div>
+
+        <!-- Footer -->
+        <footer id="footer">
+            <section>
+                <p>© Lisa Oliveira. Built with the Massively template from HTML5 UP.</p>
+            </section>
+        </footer>
+
+    </div>
+
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/jquery.scrollex.min.js"></script>
+    <script src="assets/js/jquery.scrolly.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
